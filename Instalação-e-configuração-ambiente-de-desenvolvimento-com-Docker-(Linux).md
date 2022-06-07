@@ -15,7 +15,7 @@ This command will download the code to ``template-scms`` folder.
 
 2. Enter to folder
 ```console
-cd template-folder
+cd template-scms
 ```
 3. Look that exist a Makefile in the template-folder 
 ```console
