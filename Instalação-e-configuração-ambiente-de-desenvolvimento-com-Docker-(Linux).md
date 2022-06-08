@@ -9,7 +9,7 @@
 
 1. Download the template from repository: 
 ```console 
-git clone git@github.com:scieloorg/template-scms.git  
+git clone https://github.com/scieloorg/template-scms.git
 ```
 This command will download the code to ``template-scms`` folder.
 
