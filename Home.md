@@ -5,4 +5,4 @@
 
 ## Troubleshooting
 
-- [Problem with Ubuntu version](https://github.com/scieloorg/template-scms/wiki/)
+- [Problem with Ubuntu version](https://github.com/scieloorg/template-scms/wiki/Problem-with-Ubuntu-version)
