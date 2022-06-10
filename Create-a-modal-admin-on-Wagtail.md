@@ -87,7 +87,7 @@ modeladmin_register(SourceDirectoryAdmin)
 
 ```
 
-Add this app to INSTALLED_APP in ``base.py``
+Add this app (`"source_directory"`) to `THIRD_PARTY_APPS` in ``config/settings/base.py``
 
 ```python
 THIRD_PARTY_APPS = [
