@@ -4,7 +4,7 @@
 
 ## Add a collection on Wagtail 
 
-- [Adding a collection concept on Wagtail](https://github.com/scieloorg/template-scms/wiki/)
+- [Adding a collection concept on Wagtail](https://github.com/scieloorg/template-scms/wiki/Adding-a-collection-concept-on-Wagtail)
 
 ## Troubleshooting
 
