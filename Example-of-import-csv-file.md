@@ -204,3 +204,6 @@ Access http://localhost:8000/admin/source_directory/sourcedirectoryfile/ and see
  
 <img width="1512" alt="Screen Shot 2022-06-23 at 18 45 42" src="https://user-images.githubusercontent.com/86991526/175407864-bb33fc98-63cf-4399-bdb1-257b3f943067.png">
 
+<img width="1510" alt="Screen Shot 2022-06-23 at 19 07 44" src="https://user-images.githubusercontent.com/86991526/175423361-ac2f8894-1d52-4f02-9a2a-a29547679ce3.png">
+
+
