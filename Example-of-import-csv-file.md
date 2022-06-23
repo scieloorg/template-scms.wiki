@@ -6,6 +6,8 @@ https://github.com/scieloorg/template-scms/wiki/Create-a-model-admin-on-Wagtail
 
 Update the template-scms with the lastest version.
 
+## Create a CSV import model:
+
 In the source_diretory django application change the file wagtail-hooks.py with this content: 
 
 ```python 
